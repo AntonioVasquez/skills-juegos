@@ -46,7 +46,7 @@ Copia las skills a `~/.claude/skills/`, así quedan disponibles en todos tus pro
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/<tu-usuario>/skills-juegos.git
+git clone https://github.com/AntonioVasquez/skills-juegos.git
 cd skills-juegos
 ./instalar.ps1
 ```
@@ -54,7 +54,7 @@ cd skills-juegos
 macOS / Linux / Git Bash:
 
 ```bash
-git clone https://github.com/<tu-usuario>/skills-juegos.git
+git clone https://github.com/AntonioVasquez/skills-juegos.git
 cd skills-juegos
 ./instalar.sh
 ```
@@ -66,7 +66,7 @@ Para actualizarlas: `git pull` y vuelve a ejecutar el instalador.
 Dentro de Claude Code:
 
 ```text
-/plugin marketplace add <tu-usuario>/skills-juegos
+/plugin marketplace add AntonioVasquez/skills-juegos
 /plugin install skills-juegos@skills-juegos
 ```
 
