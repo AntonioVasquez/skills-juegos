@@ -1,0 +1,8 @@
+{
+  "name": "skills-juegos",
+  "description": "Comandos simples en español para desarrollar juegos en Godot con Claude Code: historia, mapas, jefes, cinemáticas, sonido, equipos de agentes, tests e instalador.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Antonio Vasquez"
+  }
+}

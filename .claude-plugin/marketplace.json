@@ -1,0 +1,13 @@
+{
+  "name": "skills-juegos",
+  "owner": {
+    "name": "Antonio Vasquez"
+  },
+  "plugins": [
+    {
+      "name": "skills-juegos",
+      "source": "./",
+      "description": "Comandos simples en español para desarrollar juegos en Godot con Claude Code."
+    }
+  ]
+}
