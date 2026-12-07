@@ -23,7 +23,8 @@ Muestra esta tabla. Si el usuario dijo qué quiere hacer, destaca el comando que
 | `/sonido [área]` | Efectos, voces y calibración del volumen a oído |
 | `/arreglar-bug <qué pasa>` | Encontrar la causa y corregirla con test |
 | `/pulir <zona>` | Que se vea y se sienta mejor |
-| `/rendimiento [zona]` | Medir y subir los FPS sin perder calidad |
+| `/rendimiento [zona]` | Medir y subir los FPS sin perder calidad (versión rápida) |
+| `/optimizar [área]` | Recorrido paso a paso por todas las buenas prácticas de rendimiento, aplicándolas una a una |
 | `/probar [suite]` | Correr los tests |
 | `/instalador` | Exportar y generar el instalador |
 | `/guardar [mensaje]` | Actualizar el estado y hacer commit |

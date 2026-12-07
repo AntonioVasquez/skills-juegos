@@ -8,6 +8,8 @@ argument-hint: "[zona o escena]"
 
 Responde en español. Zona: $ARGUMENTS
 
+Para un recorrido completo por todas las buenas prácticas (con registro y modo navegador), usa `/optimizar`.
+
 Antes, lee la sección 7 de `lecciones-juegos/LECCIONES.md`. El PC del usuario tiene una GTX 1050.
 
 1. **Mide primero**: usa el probe del proyecto (escena `perf_probe` o el flag `--perf`), sin `--headless`. Usa A/B con la base inmediata y repite la base 2–3 veces (hay ±2–3 ms de ruido).

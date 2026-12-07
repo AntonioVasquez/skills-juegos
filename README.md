@@ -20,7 +20,8 @@ Complementan a [Claude Code Game Studios](https://github.com/donchitos/claude-co
 | `/sonido [área]` | Efectos, voces y calibración del volumen a oído |
 | `/arreglar-bug <qué pasa>` | Encontrar la causa y corregirla con test |
 | `/pulir <zona>` | Que se vea y se sienta mejor |
-| `/rendimiento [zona]` | Medir y subir los FPS sin perder calidad |
+| `/rendimiento [zona]` | Medir y subir los FPS sin perder calidad (versión rápida) |
+| `/optimizar [área]` | Analiza el juego paso a paso y aplica una a una las buenas prácticas de rendimiento (PC, móvil y navegador), con registro para continuar |
 | `/probar [suite]` | Correr los tests de Godot |
 | `/instalador` | Exportar y generar el instalador de Windows |
 | `/guardar [mensaje]` | Actualizar el estado del proyecto y hacer commit |
@@ -35,6 +36,9 @@ Además, `lecciones-juegos` no se invoca a mano: Claude la carga sola cuando tra
 /crear-jefe La Aguja
 /arreglar-bug los enemigos atacan mientras hablo con un PNJ
 /sonido calibrar
+/optimizar
+/optimizar web
+/optimizar sombras
 ```
 
 ## Instalación
